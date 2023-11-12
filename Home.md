@@ -1,5 +1,3 @@
-## Proyecto Ghost
-
 _**Cypress**_
 
 Es un framework de pruebas de aceptación automatizadas (UAT) para aplicaciones web y móviles. Se basa en el lenguaje de programación JavaScript y utiliza un enfoque de pruebas por comportamiento para verificar el comportamiento de las aplicaciones.
