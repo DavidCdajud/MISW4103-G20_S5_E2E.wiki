@@ -20,26 +20,25 @@
 
 ## Distribución de pruebas/escenarios
 
-Persona | #  Caso | Funcionalidad | Escenario | Kraken
--- | -- | -- | -- | --
-Jhos | 1 | Contraseña | Cambiar contraseña y acceder con la nueva contraseña (exitoso) | Ok
-Jhos | 2 | Contenido | Exportar contenido, eliminar contenido, importar contenido |  
-Jhos | 3 | Email newsletter | Crear newsletter, verificar creación, editar newsletter, verificar edicion |  
-Jhos | 4 | Code injection | Crear contenido header y footer y verificar su visualizacion |  
-Jhos | 5 | Announcement bar | Crear announcement bar y verificar su visualización |  
-Erik | 6 | Perfil | Modificar y validar acciones de mi perfil de ghost |  
-Erik | 7 | Importar miembros | Importar y validar miembros mediante csv |  
-Erik | 8 | Crear un miembro negativo | Crear un miembro negativo |  
-Erik | 9 | Editar un miembro negativo | Editar un miembro negativo |  
-Erik | 10 | Barra de busqueda | Buscar un post creado |  
-Javier | 11 | Dashboard | Revision general del dashboard |  
-Javier | 12 | Creacion Pages | Crear page y publicarlo |  
-Javier | 13 | Draft | Crear un draft |  
-Javier | 14 | Tags | Creacion de una etiqueta |  
-Javier | 15 | Cambio de modo | Validar cambio modo dia / noche |  
-David | 16 | Post | Crear, editar, eliminar post + validación |  
-David | 17 | Settings - Time Zone | Editar y validar |  
-David | 18 | X Card | Creación y edición Data Card |  
-David | 19 | Meta Data Card | Creación y edición Data Card |  
-David | 20 | Desing and branding | Editar y validad |  
-
+#  Caso | Persona | Funcionalidad | Escenario
+-- | -- | -- | --
+1 | Jhos | Contraseña | Cambiar contraseña y acceder con la nueva contraseña (exitoso)
+2 | Jhos | Contenido | Exportar contenido, eliminar contenido, importar contenido
+3 | Jhos | Email newsletter | Crear newsletter, verificar creación, editar newsletter, verificar edición
+4 | Jhos | Code injection | Crear contenido, header y footer y verificar su visualización
+5 | Jhos | Announcement bar | Crear announcement bar y verificar su visualización
+6 | Erik | Perfil | Modificar y validar acciones de mi perfil de Ghost
+7 | Erik | Importar miembros | Importar y validar miembros mediante csv
+8 | Erik | Crear un miembro negativo | Crear un miembro negativo
+9 | Erik | Editar un miembro negativo | Editar un miembro negativo
+10 | Erik | Barra de búsqueda | Buscar un post creado
+11 | Javier | Dashboard | Revision general del dashboard
+12 | Javier | Creación Pages | Crear page y publicarlo
+13 | Javier | Draft | Crear un draft
+14 | Javier | Tags | Creacion de una etiqueta
+15 | Javier | Cambio de modo | Validar cambio modo dia / noche
+16 | David | Post | Crear, editar, eliminar post + validación
+17 | David | Settings - Time Zone | Editar y validar
+18 | David | X Card | Creación y edición Data Card
+19 | David | Meta Data Card | Creación y edición Data Card
+20 | David | Desing and branding | Editar y validad
